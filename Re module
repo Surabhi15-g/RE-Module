@@ -1,0 +1,12 @@
+import re
+
+text = "I love programming in Python"
+pattern = r"Python"
+
+# Search for "Python" in text
+match = re.search(pattern, text)
+
+if match:
+    print("Found:", match.group())
+else:
+    print("Not found")
